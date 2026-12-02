@@ -36,7 +36,9 @@ postal_code INT8,
 phone INT,
 fax INT,
 email VARCHAR(30),
-support_rep_id VARCHAR(30));
+support_rep_id VARCHAR(30),
+loyalty_points INT
+);
 
 CREATE TABLE invoice(
 invoice_id VARCHAR(30) PRIMARY KEY,
