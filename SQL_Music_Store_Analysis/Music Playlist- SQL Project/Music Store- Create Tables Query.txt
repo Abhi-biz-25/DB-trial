@@ -54,6 +54,7 @@ total FLOAT8);
 
 CREATE TABLE invoice_line(
 invoice_line_id VARCHAR(50) PRIMARY KEY,
+year INT,
 invoice_id VARCHAR(30),
 track_id VARCHAR(30),
 unit_price VARCHAR(30),
