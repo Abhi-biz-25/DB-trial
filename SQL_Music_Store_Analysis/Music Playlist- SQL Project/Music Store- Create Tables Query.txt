@@ -26,6 +26,7 @@ email VARCHAR(30));
 
 CREATE TABLE customer(
 customer_id VARCHAR(30) PRIMARY KEY,
+year INT,
 first_name CHAR(30),
 last_name CHAR(30),
 company VARCHAR(30),
