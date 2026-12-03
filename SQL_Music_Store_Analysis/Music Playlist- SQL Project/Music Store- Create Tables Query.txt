@@ -42,6 +42,7 @@ support_rep_id VARCHAR(30));
 
 CREATE TABLE invoice(
 invoice_id VARCHAR(30) PRIMARY KEY,
+year INT,
 customer_id VARCHAR(30),
 invoice_date TIMESTAMP,
 billing_address VARCHAR(120),
