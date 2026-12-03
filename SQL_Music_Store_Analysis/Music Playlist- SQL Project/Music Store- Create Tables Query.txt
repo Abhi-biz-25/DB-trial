@@ -74,10 +74,12 @@ unit_price INT16);
 
 CREATE TABLE playlist(
 playlist_id VARCHAR(50) PRIMARY KEY,
+year INT,
 name  VARCHAR(30));
 
 CREATE TABLE playlist_track(
 playlist_id VARCHAR(50) PRIMARY KEY,
+year INT,
 track_id VARCHAR(50) PRIMARY KEY);
 
 CREATE TABLE artist(
