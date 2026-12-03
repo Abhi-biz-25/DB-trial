@@ -7,6 +7,7 @@ USING asset_no::INT;
 
 CREATE TABLE employee(
 employee_id VARCHAR(50) PRIMARY KEY,
+year INT,
 last_name CHAR(50),
 first_name CHAR(50),
 title VARCHAR(50),
