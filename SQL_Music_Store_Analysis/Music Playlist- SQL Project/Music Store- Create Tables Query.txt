@@ -16,7 +16,7 @@ birthdate TIMESTAMP,
 hire_date TIMESTAMP,
 address VARCHAR(120),
 city VARCHAR(50),
-state VARCHAR(50),
+
 country VARCHAR(30),
 postal_code VARCHAR(30),
 phone VARCHAR(30),
